@@ -25,19 +25,3 @@
 * [[Newsletter | Newsletter]]
 * [[Available Projects | Available Projects]]
 * [[Results Archive | Results Archive]]
-
-***
-
-#### Development
-
-* [[Repository Structure | Repository Structure]]
-* [[Continuous Integration | Continuous Integration]]
-* [[Code Structure | Code Structure]]
-* [[Code Style | code style]]
-* [[Documentation Style | documentation style]]
-* [[Contribution Guide | Contribution Guide]]
-* [[Specifications/Deliverables | Specifications]]
-* [[Eclipse IDE | Eclipse IDE]]
-* [[Release Management | Release Management]]
-* [[Project Team | Project Team]]
-* [[Test suites and reports | Development test suites and reports]]
