@@ -15,7 +15,7 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 [[eop-resources-1.2.3.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.3/resources/eop-resources-1.2.3.tar.gz]]
 
 3. Download and and save the installation shell script into your home directory:  
-[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/1.2.3/resources/install.sh]]
+[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.3/resources/install.sh]]
 
 4. [Optional for Installing TreeTagger] Download and and save the build.xml ant file into your home directory:  
 [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.3/resources/build.xml]]
