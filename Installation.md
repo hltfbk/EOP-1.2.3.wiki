@@ -79,6 +79,7 @@ Resources like WordNet and Wikipedia as well as the configuration files of the p
  ```
     > cd  ~/
     > tar -xvzf eop-resources-1.2.3.tar.gz
+    > export EOP_RESOURCES="/home/user_name/eop-resources-1.2.3.tar.gz
  ```
  It will create the directory eop-resources-1.2.3 containing all the needed files.
 
