@@ -7,7 +7,7 @@ EOP 1.2.2
 
 date: May 2015  
 
-new features: 
+_New Features_: 
 
 * LAP based on DKPro 1.7
 
