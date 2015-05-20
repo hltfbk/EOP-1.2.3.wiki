@@ -1,0 +1,10 @@
+BIUTEE is a transformation-based EDA, provided now as part of the Excitement Open Platform.
+This [[Components-Description#EDA|EDA]] requires a specific [[Linguistic-Analysis-Pipeline|LAP]], which is provided internally, as part of BIUTEE.
+
+An older (and now obsolete) stand-alone version of BIUTEE can be found here:
+[[http://cs.biu.ac.il/~nlp/downloads/biutee]].
+
+* [[Installing-BIUTEE|Installing BIUTEE]]
+* [[Running-BIUTEE|Running BIUTEE]]
+* [[Running-BIUTEE-Tracer|Running BIUTEE's visual tracing tool]]
+* [[BIUTEE-Knowledge-Resources|BIUTEE's knowledge resources]]
