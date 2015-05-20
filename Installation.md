@@ -28,7 +28,7 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
  ### both the EOP and TreeTagger (ii).
  (i)  > bash ./install.sh 1.2.3
  (ii) > bash ./install.sh 1.2.3 treetagger  
- > export EOP_RESOURCES="YOUR_HOME_DIRECTORY/Excitement-Open-Platform-1.2.3/target/EOP-1.2.3/eop-resources-1.2.3/"
+ > export EOP_RESOURCES="/home/user_name/Excitement-Open-Platform-1.2.3/target/EOP-1.2.3/eop-resources-1.2.3/"
  ``` 
 
 
