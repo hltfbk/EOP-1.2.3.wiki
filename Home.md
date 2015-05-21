@@ -9,7 +9,7 @@ _New Features:_
 _Bug Fixes:_  
 * Some dependencies in the adarte module were wrong.
 
-_Other changes:_
+_Other small changes:_
 * CLARK (Bulgarian pipeline) data moved from lap/resources to the separate file of the resources (i.e., eop-resources zip file).
 
 
