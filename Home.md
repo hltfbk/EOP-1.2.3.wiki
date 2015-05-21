@@ -4,6 +4,7 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 
 _New Features:_  
 * Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown).
+* Configuration files for evaluating EDAs on Bulgarian 
 
 _Bug Fixes:_  
 * Dependencies version in the adarte project file were wrong
