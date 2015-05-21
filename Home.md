@@ -8,4 +8,9 @@ _New Features:_
 _Bug Fixes:_  
 * Dependencies version in the adarte project file were wrong
 
+_Other changes:_
+* CLARK (Bulgarian pipeline) data moved from lap/resources to the separate file of the resources (i.e., eop-resources zip file).
+
+
+
 
