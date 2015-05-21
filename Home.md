@@ -4,10 +4,10 @@ The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/
 
 _New Features:_  
 * Scorer for evaluating multi-class classification problems (e.g. Entailment, Contradiction, Unknown).
-* Configuration files for evaluating EDAs on Bulgarian 
+* Configuration files for evaluating EDAs on Bulgarian too.
 
 _Bug Fixes:_  
-* Dependencies version in the adarte project file were wrong
+* Dependencies version in the adarte project file were wrong.
 
 _Other changes:_
 * CLARK (Bulgarian pipeline) data moved from lap/resources to the separate file of the resources (i.e., eop-resources zip file).
