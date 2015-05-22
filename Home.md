@@ -10,7 +10,7 @@ _Bug Fixes:_
 * Some dependencies in the AdArte module were wrong.
 
 _Other small changes:_
-* CLARK (Bulgarian pipeline) data moved from lap/resources to the separate file of the resources (i.e., eop-resources zip file).
+* CLaRK (Bulgarian pipeline) data moved from lap/resources to the separate file of the resources (i.e., eop-resources zip file).
 
 
 
