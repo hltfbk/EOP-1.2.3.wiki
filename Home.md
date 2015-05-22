@@ -11,6 +11,7 @@ _Bug Fixes:_
 
 _Other small changes:_
 * CLaRK (Bulgarian pipeline) data moved from lap/resources to the separate file of the resources (i.e., eop-resources zip file).
+* Removed deprecated files and directories.
 
 
 
