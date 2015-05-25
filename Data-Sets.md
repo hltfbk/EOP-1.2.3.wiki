@@ -31,7 +31,7 @@ and the  SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-
 **OMQ** data set, a RTE-style dataset semi-automatically created from manually categorized German customer requests. More details about the dataset and a download link can be found [here](http://www.dfki.de/~neumann/resources/omqdata.html).
 
 
-**References:**
+####References####
 
 Kotlerman, Lili, Ido Dagan, Bernardo Magnini, and Luisa Bentivogli. To be published. Textual entailment graphs. Journal of Natural Language Engineering Special Issue on Graphs for NLP, 12.
 
