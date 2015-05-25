@@ -29,3 +29,10 @@ There are  a number of annotated data sets you can use with the EOP. Some of the
 and the  SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/data-sets/SICK.zip)
 
 **OMQ** data set, a RTE-style dataset semi-automatically created from manually categorized German customer requests. More details about the dataset and a download link can be found [here](http://www.dfki.de/~neumann/resources/omqdata.html).
+
+
+**References:**
+
+Kotlerman, Lili, Ido Dagan, Bernardo Magnini, and Luisa Bentivogli. To be published. Textual entailment graphs. Journal of Natural Language Engineering Special Issue on Graphs for NLP, 12.
+
+Marelli, Marco, Stefano Menini, Marco Baroni, Luisa Bentivogli, Raaella Bernardi, and Roberto Zamparelli. 2014b. A SICK cure for the evaluation of compositional distributional semantic models. In Proceedings of the Ninth International Conference on Language  Resources  and  Evaluation  (LREC-2014),  Reykjavik, Iceland, May 26-31, 2014., pages 216-223.
