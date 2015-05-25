@@ -24,13 +24,13 @@ There are  a number of annotated data sets you can use with the EOP. Some of the
 #### Data Sets that have to be downloaded separately 
 
 **The EXCITEMENT data sets** (Kotlerman et al, 2015) contain negative feedbacks from customers where they state reasons for dissatisfaction with a given company. The data sets are available for English and Italian. For each language, the release is composed of 4 data sets, structured along the two orthogonal dimensions of balanced-unbalanced and mixed-pure. Balanced-unbalanced refers to the fact that the data set contains a comparable number of positive and negative examples (balanced) or not (unbalanced), while mixed-pure regards the possibility to have the T-H pairs of a specific topic equally distributed between training and test set (mixed) or only in train or in test (i.e., pure).
-* EXCITEMENT English data set
-* EXCITEMENT Italian data set
+* English data set [download](http://www).
+* Italian data set [download](http://www).
 
 **SICK** (Marelli et al, 2014) is the data set that was used at [SemEval-2014](http://alt.qcri.org/semeval2014/task1/) for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). It consists of 9,840 English sentence pairs, built starting from two existing sets: the 8K ImageFlickr data
 and the  SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/data-sets/SICK.zip)
 
-**OMQ** data set, a RTE-style dataset semi-automatically created from manually categorized German customer requests. More details about the dataset and a download link can be found [here](http://www.dfki.de/~neumann/resources/omqdata.html).
+**OMQ** data set, a RTE-style dataset semi-automatically created from manually categorized German customer requests. [download](http://www.dfki.de/~neumann/resources/omqdata.html).
 
 
 ####References####
