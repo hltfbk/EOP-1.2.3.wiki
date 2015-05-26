@@ -27,7 +27,7 @@ There are  a number of annotated data sets you can use with the EOP. Some of the
 * English data set [download](http://www)
 * Italian data set [download](http://www)
 
-while the data set which originates the 4 splits data set is available following the link below:
+while the data set which was used to produce the 4 splits is available by following the link below:
 
 * EXCITEMENT data sets (Kotlerman et al, 2015) <a href="http://hlt-nlp.fbk.eu/technologies/textual-entailment-graph-dataset" target="_blank">download</a>
 
