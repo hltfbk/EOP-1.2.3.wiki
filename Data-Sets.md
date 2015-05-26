@@ -34,7 +34,7 @@ while the data set which was used to produce the 4 splits is available by follow
 
 **SICK** (Marelli et al, 2014) is the data set that was used at [SemEval-2014](http://alt.qcri.org/semeval2014/task1/) for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). It consists of 9,840 English sentence pairs, built starting from two existing sets: the 8K ImageFlickr data and the SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/data-sets/SICK.zip)
 
-**OMQ** data set, a RTE-style dataset semi-automatically created from manually categorized German customer requests. [download](http://www.dfki.de/~neumann/resources/omqdata.html).
+**OMQ** data set, a RTE-style dataset semi-automatically created from manually categorized German customer requests. <a href="http://www.dfki.de/~neumann/resources/omqdata.html" target="_blank">download</a>
 
 
 ####References####
