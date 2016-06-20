@@ -8,7 +8,7 @@ http://dx.doi.org/10.1017/S1351324916000176
 ROBERTO ZANOLI and SILVIA COLOMBO. A transformation-driven approach for recognizing textual entailment. Natural Language Engineering, available on CJO2016. doi:10.1017/S1351324916000176. 
 
 ##### BibTeX Format
-``
+```
 @article{NLE:10369538,
 author = {ZANOLI,ROBERTO and COLOMBO,SILVIA},
 title = {A transformation-driven approach for recognizing textual entailment},
@@ -23,4 +23,4 @@ numpages = {28},
 doi = {10.1017/S1351324916000176},
 URL = {http://journals.cambridge.org/article_S1351324916000176},
 }
-``
+```
