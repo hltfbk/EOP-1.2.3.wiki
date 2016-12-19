@@ -406,7 +406,7 @@ A complete list of the EOPRunner parameters can be seen [[here|EOPRunner Command
      -config ./eop-resources-1.2.3/configuration-files/MaxEntClassificationEDA_Base+OpenNLP_EN.xml 
      -train
      -trainFile ./eop-resources-1.2.3/data-set/English_dev.xml
-     -trainDir /tmp/EN/dev
+     -trainDir /tmp/EN/dev1
      -test
      -text "The students had 15 hours of lectures and practice sessions on the topic of Textual Entailment." 
      -hypothesis "The students must have learned quite a lot about Textual Entailment."
