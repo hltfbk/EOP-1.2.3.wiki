@@ -20,10 +20,10 @@ Questions about EOP should be directed to the EOP mailing lists.
 
 ### Contents:
 
-1. [Downloading and Installing EOP](#Downloading-and-Installing-EOP)
-2. [Hello World!](#Hello-World!)
-3. [Pre-processing data sets](#Pre-processing-data-sets)
-4. [Creating new models](#Creating-new-models)
+1. [Downloading and Installing EOP](#downloading-and-installing-eop)
+2. [Hello World!](#hello-world!)
+3. [Pre-processing data sets](#pre-processing-data-sets)
+4. [Creating new models](#creating-new-models)
 5. [Annotating text/hypothesis pairs](#annotating-text/hypothesis-pairs)
 6. [Evaluating the results](#evaluating-the-results)
 
