@@ -507,7 +507,7 @@ where:
 The pre-processed files are stored in /tmp/EN/dev/ as set in the configuration file.
 
 
-## 4. <a name="Creating new models"></a>Creating new models
+# Creating new models
 
 ![Training](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Training.jpg?raw=true)
 
