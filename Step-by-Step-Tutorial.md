@@ -572,7 +572,7 @@ where:
 
 
 
-## Step 5. <a name="Annotating text/hypothesis pairs"></a>Annotating text/hypothesis pairs
+# Annotating text/hypothesis pairs
 
 ![Annotation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Annotation.jpg?raw=true)
 
