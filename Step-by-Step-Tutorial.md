@@ -9,12 +9,6 @@ End
 
 This guide explains how to set up and use EOP. It offers step-by-step instructions to download, install, configure, and run EOP code and its related support resources and tools. It has been thought for users who want to use the software platform as it is whereas developers who want to contribute to the code have to follow the instruction reported in: https://github.com/hltfbk/Excitement-Open-Platform/wiki/Contribution-Guide
 
-# Header1
-# Header2
-
-[[Link-name1|#Header1]]
-[Link-name2](#Header2)
-
 The EOP library contains several components for pre-processing data (Linguistic Analysis Pipeline -LAP)and for annotating textual entailment relations (Entailment Decision Algorithm -EDA). Components for pre-processing allow for annotating data with useful information (e.g. lemma, part-of-speech) whereas textual entailment components allow for training new models end then using them to annotate entailment relations in new data. Each of these facilities is accessible via the EOP Application Program Interface (![api][api_image]). In addition, a Command Line Interface (![cli][cli_image]) is provided for convenience of experiments and training. 
 
 In the rest of this guide we will report examples for both of these possibilities whereas Java code examples is on the line of the material used in the Fall School class for Textual Entailment in Heidelberg; see their web site for further information and code updates: http://fallschool2013.cl.uni-heidelberg.de/
@@ -798,6 +792,8 @@ where:
 
 
 ## Step 6. <a name="Evaluating the results"></a>Evaluating the results
+
+#Evaluating the results
 
 ![Evaluation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Evaluation.jpg?raw=true)
 
