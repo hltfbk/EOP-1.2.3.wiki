@@ -109,28 +109,28 @@ This section shows, with minimal code, how to annotate entailment relation via !
 ![eclipse_image1](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image1.jpg?raw=true)
 
 3. Scroll to the Maven folder, open it, and choose Maven Project. Then choose Next.  
-<p>
+
 ![eclipse_image](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image2.jpg?raw=true)  
-</p>
+
 4. Choose to Create a simple project. For the purposes of this tutorial, we will choose the simple project. This will create a basic, Maven-enabled Java project. Leave other options as is, and click Next.
-<p>
+
 ![eclipse_image3](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image3.jpg?raw=true)  
-</p>
+
 5. Now, you will need to enter information regarding the Maven Project you are about to create. Visit the Maven documentation for a more in-depth look at the Maven Coordinates (http://maven.apache.org/pom.html#Maven_Coordinates). Basically, the Group Id should correspond to your organization name, and the Artifact Id should correspond to the project’s name. The version is up to your discretion as is the packing and other fields. Fill out the appropriate information, and click Finish.  
-<p>
+
 ![eclipse_image8](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image8.jpg?raw=true)  
-</p>
+
 6. At this point your project should have been created. We will place our Java code in /src/main/java. 
-<p>
+
 ![eclipse_image4](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image4.jpg?raw=true)
-</p>
+
 7. Open the pom.xml file to view the structure Maven has set up. In this file, you can see the information entered in Step 5. Now we have to specify the EOP dependencies and the repository where they are into the pom.xml file.  
-<p>
+
 ![eclipse_image6](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image6.jpg?raw=true)
 8. Always in Eclipse, navigate to src/main/java > New > Class in order to start writing your code. You can name it as HelloWorld.  
-<p>
+
 ![eclipse_image10](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image10.jpg?raw=true)
-</p>
+
 9. Add the following code into the page of the created Java class; here to make the example easier we will not create a package for our Java class but we will use the default one.  
 
  ```
