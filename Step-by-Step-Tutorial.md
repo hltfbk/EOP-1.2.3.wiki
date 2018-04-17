@@ -27,7 +27,7 @@ Questions about EOP should be directed to the EOP mailing lists.
 5. [Annotating text/hypothesis pairs](#annotating-text-hypothesis-pairs)
 6. [Evaluating the results](#evaluating-the-results)
 
-Appendix A: [Hello World! code and additional examples](Hello World! code and additional examples)  
+Appendix A: [Hello World! code and additional examples](Hello-World!-code-and-additional-examples)  
 Appendix B: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
 Appendix C: [Utility Code](Step-by-Step, Utility-Code)    
 Appendix D: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Platform/wiki/BIUTEE)
