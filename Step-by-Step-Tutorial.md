@@ -110,7 +110,7 @@ This section shows, with minimal code, how to annotate entailment relation via !
 </p>  
 3. Scroll to the Maven folder, open it, and choose Maven Project. Then choose Next.  
 <p>
-![eclipse_image](../blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image2.jpg?raw=true)  
+![eclipse_image](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/eclipse_image2.jpg?raw=true)  
 </p>
 4. Choose to Create a simple project. For the purposes of this tutorial, we will choose the simple project. This will create a basic, Maven-enabled Java project. Leave other options as is, and click Next.
 <p>
