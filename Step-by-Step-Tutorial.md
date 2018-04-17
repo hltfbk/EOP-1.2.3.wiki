@@ -21,7 +21,7 @@ Questions about EOP should be directed to the EOP mailing lists.
 ### Contents:
 
 1. [Downloading and Installing EOP](#downloading-and-installing-eop)
-2. [Hello World!](#hello-world)
+2. [Hello World!](#hello-world\!)
 3. [Pre-processing data sets](#pre-processing-data-sets)
 4. [Creating new models](#creating-new-models)
 5. [Annotating text/hypothesis pairs](#annotating-text/hypothesis-pairs)
@@ -84,7 +84,7 @@ Using EOP via ![api][api_image] involves using the EOP Maven artifacts whereas !
 
 
 
-# Hello World
+# Hello World!
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
