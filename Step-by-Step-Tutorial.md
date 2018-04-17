@@ -791,7 +791,7 @@ where:
 
 
 
-## Step 6. <a name="Evaluating the results"></a>Evaluating the results
+## Step 6. #Evaluating the results
 
 ![Evaluation](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Evaluation.jpg?raw=true)
 
