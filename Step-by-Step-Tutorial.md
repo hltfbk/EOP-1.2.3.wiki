@@ -20,11 +20,11 @@ Questions about EOP should be directed to the EOP mailing lists.
 
 ### Contents:
 
-1. [Downloading and Installing EOP](#Downloading and Installing EOP)
-2. [Hello World!](#Hello World!)
-3. [Pre-processing data sets](#Pre-processing data sets)
-4. [Creating new models](#Creating new models)
-5. [Annotating text/hypothesis pairs](#Annotating text/hypothesis pairs)
+1. [Downloading and Installing EOP](#Downloading-and-Installing-EOP)
+2. [Hello World!](#Hello-World!)
+3. [Pre-processing data sets](#Pre-processing-data-sets)
+4. [Creating new models](#Creating-new-models)
+5. [Annotating text/hypothesis pairs](#annotating-text/hypothesis-pairs)
 6. [Evaluating the results](#evaluating-the-results)
 
 Appendix A: [Hello World! code and additional examples](Hello World! code and additional examples)  
@@ -34,7 +34,7 @@ Appendix D: [BIUTEE Installation](https://github.com/hltfbk/Excitement-Open-Plat
 
 
 
-## Step 1. <a name="Downloading and Installing EOP"></a>Downloading and Installing EOP
+# Downloading and Installing EOP
 
 ![Installation](../blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Installation.jpg?raw=true)
 
@@ -84,7 +84,7 @@ Using EOP via ![api][api_image] involves using the EOP Maven artifacts whereas !
 
 
 
-## Step 2. <a name="Hello World!"></a>Hello World!
+# Hello World!
 
 ![Test](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Test.jpg?raw=true)
 
@@ -428,7 +428,7 @@ where:
 
 
 
-## Step 3. <a name="Pre-processing data sets"></a>Pre-processing data sets
+# Pre-processing data sets
 
 ![Preprocessing](https://github.com/hltfbk/Excitement-Open-Platform/blob/gh-pages/wiki-images/step-by-step-tutorial/Step-by-Step-Pipeline-Preprocessing.jpg?raw=true)
 
