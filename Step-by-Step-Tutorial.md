@@ -25,7 +25,7 @@ Questions about EOP should be directed to the EOP mailing lists.
 3. [Pre-processing data sets](#Pre-processing data sets)
 4. [Creating new models](#Creating new models)
 5. [Annotating text/hypothesis pairs](#Annotating text/hypothesis pairs)
-6. [Evaluating the results](#evaluating-the-results)
+6. [Evaluating the results](#step-6.-evaluating-the-results)
 
 Appendix A: [Hello World! code and additional examples](Hello World! code and additional examples)  
 Appendix B: [TreeTagger Installation](Step-by-Step, TreeTagger-Installation)  
